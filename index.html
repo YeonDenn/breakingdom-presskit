@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《摇人攻城 Breakingdom》官方媒体资料包 | Press Kit (CN Mirror)</title>
+  <meta name="description" content="《摇人攻城 Breakingdom》官方媒体资料包（中国大陆直连镜像）：无文字高清主视觉图、透明 Logo、1080p 实机截图、实机动图 GIF、游戏简介与直播/视频变现授权说明。开发/发行：JojiBrothers。" />
+  <link rel="icon" href="assets/logos/breakingdom_shortcut_icon_256x256.ico" />
+  <style>
+    :root {
+      --bg: #110d17;
+      --bg-card: #1b1525;
+      --bg-card-2: #221a2f;
+      --border: #3a2d4d;
+      --gold: #f0c45c;
+      --gold-dim: #c79a3b;
+      --crimson: #d8453b;
+      --crimson-soft: rgba(216, 69, 59, 0.16);
+      --text: #f3eee6;
+      --muted: #b6abbf;
+      --ok: #58c98a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(17, 13, 23, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text);
+    }
+    .brand img {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      border: 1px solid var(--gold-dim);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--gold); text-decoration: none; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+      text-decoration: none !important;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: linear-gradient(180deg, #f6d173, #d99f32);
+      color: #1a1206;
+      border-color: #ffe299;
+    }
+    .btn-primary:hover { filter: brightness(1.06); }
+    .btn-secondary {
+      background: var(--bg-card-2);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--gold-dim); color: var(--gold); }
+    .btn-sm { padding: 6px 12px; font-size: 13px; border-radius: 6px; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      background: #171020;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(17,13,23,0.45) 0%, rgba(17,13,23,0.92) 82%, var(--bg) 100%),
+                  url('assets/keyart/breakingdom_keyart_notext_3840x1240.png') center/cover no-repeat;
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 48px 20px 40px;
+    }
+    .hero-logo {
+      max-width: 340px;
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 14px;
+      filter: drop-shadow(0 6px 20px rgba(0,0,0,0.7));
+    }
+    .hero-title {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+    .hero-sub {
+      margin: 0 0 20px;
+      max-width: 720px;
+      color: #e4dce9;
+      font-size: 16px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 13px;
+      background: rgba(27, 21, 37, 0.88);
+      border: 1px solid var(--border);
+      color: #e7deee;
+    }
+    .pill strong { color: var(--gold); }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .mirror-note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Container & Sections */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    section {
+      margin-top: 40px;
+      scroll-margin-top: 76px;
+    }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .sec-head h2 {
+      margin: 0;
+      font-size: 21px;
+      color: var(--gold);
+    }
+    .sec-desc {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Cards & Tables */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .card-header h3 {
+      margin: 0;
+      font-size: 17px;
+      color: var(--text);
+    }
+    .facts-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .facts-table th, .facts-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #2b213a;
+      text-align: left;
+      vertical-align: top;
+    }
+    .facts-table th {
+      width: 210px;
+      color: var(--gold);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .facts-table tr:last-child th, .facts-table tr:last-child td { border-bottom: none; }
+
+    .copy-block p { margin: 0 0 10px; }
+    .copy-block p:last-child { margin-bottom: 0; }
+    .copy-block ul { margin: 0; padding-left: 20px; }
+    .copy-block li { margin-bottom: 8px; }
+    .copy-block li:last-child { margin-bottom: 0; }
+
+    .alert {
+      background: var(--crimson-soft);
+      border: 1px solid rgba(216, 69, 59, 0.5);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 14px;
+      margin-bottom: 16px;
+      color: #ffdcd9;
+    }
+    .alert strong { color: #ff8e84; }
+
+    /* Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .asset-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .asset-thumb {
+      background: #0c0912;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      cursor: zoom-in;
+      position: relative;
+    }
+    .asset-thumb.checker {
+      background-image:
+        linear-gradient(45deg, #251d33 25%, transparent 25%),
+        linear-gradient(-45deg, #251d33 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #251d33 75%),
+        linear-gradient(-45deg, transparent 75%, #251d33 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+      background-color: #171222;
+    }
+    .asset-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .asset-thumb.cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .badge-warn {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(185, 36, 28, 0.94);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .asset-meta {
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+      justify-content: space-between;
+    }
+    .asset-title {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .asset-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .asset-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(8, 6, 12, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 92vh;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 48px rgba(0,0,0,0.8);
+    }
+
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 680px) {
+      .facts-table th { width: 120px; white-space: normal; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <img src="assets/logos/breakingdom_app_icon_184x184.jpg" alt="摇人攻城 Breakingdom 图标" />
+      <span>《摇人攻城 Breakingdom》媒体资料包</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#factsheet">基础信息</a>
+      <a href="#copy">简介与特色</a>
+      <a href="#gifs">实机动图</a>
+      <a href="#keyart">主视觉 &amp; Logo</a>
+      <a href="#screenshots">实机截图</a>
+      <a href="#license">授权许可</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="Breakingdom_PressKit_CN_v1.zip" download>下载完整 ZIP (30.4 MB)</a>
+  </div>
+</header>
+
+<section class="hero" style="margin-top:0;">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <img class="hero-logo" src="assets/logos/breakingdom_logo_transparent_1280x720.png" alt="Breakingdom Logo" />
+    <h1 class="hero-title">《摇人攻城 Breakingdom》官方媒体资料包（简体中文直连镜像）</h1>
+    <p class="hero-sub">拉一下拉杆，百万大军倾巢而出的老虎机肉鸽卡组构筑游戏。本页提供中国大陆可直连下载的无水印主视觉图、透明 Logo、1080p 实机截图、实机 GIF 动图及媒体/UP主授权说明。</p>
+    <div class="pills">
+      <span class="pill">开发/发行：<strong>JojiBrothers</strong>（韩国2人独立团队）</span>
+      <span class="pill">免费试玩版：<strong>2027年1月27日</strong>（含简体中文·24座城堡）</span>
+      <span class="pill">正式发售：<strong>2027年3月30日</strong>（无抢先体验）</span>
+      <span class="pill">平台：<strong>PC / Steam</strong>（App ID: 5797470）</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="Breakingdom_PressKit_CN_v1.zip" download>⬇ 一键下载完整媒体资料包 ZIP（30.4 MB）</a>
+      <a class="btn btn-secondary" href="assets/text/presskit.zh-hans.md" download>下载中文资料文本 (.md)</a>
+      <a class="btn btn-secondary" href="assets/text/presskit.en.md" download>English Press Kit (.md)</a>
+    </div>
+    <div class="lang-bar">
+      <span style="font-size:13px;color:var(--muted);align-self:center;">多语言资料包文本：</span>
+      <a class="btn btn-secondary btn-sm" href="assets/text/presskit.zh-hans.md" target="_blank">简体中文</a>
+      <a class="btn btn-secondary btn-sm" href="assets/text/presskit.en.md" target="_blank">English</a>
+      <a class="btn btn-secondary btn-sm" href="assets/text/presskit.ko.md" target="_blank">한국어</a>
+      <a class="btn btn-secondary btn-sm" href="assets/text/presskit.ja.md" target="_blank">日本語</a>
+      <a class="btn btn-secondary btn-sm" href="assets/text/presskit.ru.md" target="_blank">Русский</a>
+    </div>
+    <p class="mirror-note">更新日期：2026-12-09 · 所有图片与动图均可直接点击预览或单独下载，无需登录或网盘客户端。</p>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- 1. Factsheet -->
+  <section id="factsheet">
+    <div class="sec-head">
+      <h2>1. 基础信息表（Factsheet）</h2>
+    </div>
+    <div class="card" style="padding:8px 16px;">
+      <table class="facts-table">
+        <tr><th>官方游戏名称</th><td><strong>摇人攻城 Breakingdom</strong></td></tr>
+        <tr><th>开发商 / 发行商</th><td>JojiBrothers（韩国2人独立游戏开发团队 · 自主发行）</td></tr>
+        <tr><th>游戏类型</th><td>老虎机肉鸽卡组构筑（Slot Machine Roguelike Deckbuilder） / 策略、独立</td></tr>
+        <tr><th>发行平台与操作</th><td>PC（Steam，Windows 64位）· 支持键鼠（计划支持手柄）</td></tr>
+        <tr><th>游玩人数</th><td>单人</td></tr>
+        <tr><th>Steam App ID</th><td>正式版：<code>5797470</code>（摇人攻城 Breakingdom） / 试玩版：<code>5805560</code>（Breakingdom Demo，随试玩版同步公开）</td></tr>
+        <tr><th>免费试玩版上线日期</th><td><strong>2027年1月27日</strong>（完整第一王国：8片领地、共 24 座城堡直至王城 · 首发支持 5 种语言）</td></tr>
+        <tr><th>正式发售日期</th><td><strong>2027年3月30日</strong>（直接正式发售，无抢先体验）</td></tr>
+        <tr><th>支持语言（界面）</th><td>首发 5 种语言：<strong>简体中文</strong>、英语、韩语、日语、俄语（正式版计划扩展更多语言）</td></tr>
+        <tr><th>最低 / 推荐配置</th><td>Windows 10/11 (64-bit) · 双核 2.0 GHz（推荐四核 2.5 GHz）· 4 GB 内存（推荐 8 GB）· OpenGL 2.1/3.3 · 200 MB 空间</td></tr>
+        <tr><th>Steam 商店页与宣传片</th><td>即将公开（预计 2026 年 12 月中旬上线，上线后本页同步更新直达链接）</td></tr>
+        <tr><th>官方社媒与主页</th><td>
+          YouTube：<a href="https://www.youtube.com/@JojiBrothersDev" target="_blank" rel="noopener">@JojiBrothersDev</a> ·
+          Bluesky：<a href="https://bsky.app/profile/jojibrothers.bsky.social" target="_blank" rel="noopener">@jojibrothers.bsky.social</a> ·
+          Instagram：<a href="https://www.instagram.com/jojibrothers/" target="_blank" rel="noopener">@jojibrothers</a> ·
+          TikTok：<a href="https://www.tiktok.com/@jojibrothers" target="_blank" rel="noopener">@jojibrothers</a> ·
+          note.com：<a href="https://note.com/jojibrothers" target="_blank" rel="noopener">note.com/jojibrothers</a>
+        </td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- 2. Copy & Features -->
+  <section id="copy">
+    <div class="sec-head">
+      <h2>2. 游戏简介、核心特色与 AI 声明（支持一键复制）</h2>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3>一句话简介（Short Description）</h3>
+        <button class="btn btn-secondary btn-sm" onclick="copyText('txt-short', this)">一键复制</button>
+      </div>
+      <div id="txt-short" class="copy-block">
+        <p>拉一下拉杆，百万大军倾巢而出的老虎机肉鸽！5×4 老虎机上的卡牌凭各自独特的效应不断壮大兵力，无数士兵向城堡发起冲锋。与老虎机恶魔贝蒂联手，碾碎人类的城堡吧！</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3>游戏介绍（Overview）</h3>
+        <button class="btn btn-secondary btn-sm" onclick="copyText('txt-overview', this)">一键复制</button>
+      </div>
+      <div id="txt-overview" class="copy-block">
+        <p>《摇人攻城 Breakingdom》是一款老虎机肉鸽卡组构筑游戏，每拉一次拉杆，大军便会涌向战场。</p>
+        <p>人类联盟的突袭掀起了人魔战争，魔族被逐出地面，历史遭到篡改，虚假的英雄受到世人歌颂。如今，由老虎机恶魔贝蒂改造的老虎机正在地底转动，将战死后四散的魔族灵魂召唤为佣兵。讨伐虚假的英雄，揭开人类联盟所掩埋的真相吧。</p>
+        <p>拉动拉杆，卡袋中的卡牌落入 5×4 的老虎机，无赔付线限制，所有格子同步联动爆发：骑士挥剑，弓手在同一列叠加，法师串联倍率，工兵引爆火药桶。出现在老虎机上的每一名士兵都会开赴上方的战场，冲撞城墙。组合越大，军队越庞大，再坚固的城堡也能一举攻陷。</p>
+        <p>每次攻击后，玩家可从三张新卡中选一张放入卡袋，或选择跳过。每攻破一座城堡，就能在商店购买卡包、遗物和机器零件。设计你的卡袋，改造你的老虎机，用更强的组合一击摧毁下一座城堡。</p>
+        <p>免费试玩版将于 2027年1月27日 上线，开放完整的第一个王国（8片领地、共24座城堡直至王城）以及指挥官贝蒂，首发支持简体中文、英语、韩语、日语和俄语。正式版将于 2027年3月30日 直接正式发售，无抢先体验。</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3>核心特色（Key Features）</h3>
+        <button class="btn btn-secondary btn-sm" onclick="copyText('txt-features', this)">一键复制</button>
+      </div>
+      <div id="txt-features" class="copy-block">
+        <ul>
+          <li><strong>布局决定一切的纯策略协同：</strong>无赔付线、无隐藏规则，所有效果都明明白白写在卡牌、遗物或零件上。骑士晋升、狼群繁殖、地狱之卵孵化成巨兽；空格也会混入卡袋，每加入一张卡都必须对得起它占的那一格。</li>
+          <li><strong>6 个零件槽（含涂装），亲自改造老虎机：</strong>让单格伤害翻三倍的“聚光灯”、增加第五次攻击的拉杆、将左侧两列卡牌完整复制到右侧两列并同步触发的“镜面转轴”——每个零件都会改写老虎机的规则。</li>
+          <li><strong>一格扭转乾坤：推动转轴（Nudge）：</strong>拉杆后可以把任意一列或一行推动一格。被推出的卡牌回到卡袋，下一张卡滑入补位，用每座城堡有限的推轴机会把功亏一篑变成关键突破。</li>
+          <li><strong>城堡也会反击：攻克防御设施：</strong>护城河、箭塔、厚重的城门各有血量。是先拆防御设施抢夺额外金币和战利品，还是集中火力直破城墙，由你抉择。</li>
+          <li><strong>24 座城堡、一个王国——以及更广阔的征途：</strong>单局征服整片人类王国（8 片领地 × 3 座城堡 = 24 座城堡，第 8 片领地领主城堡即王城）。正式版中还有更多王国与指挥官等待征服。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3>生成式 AI 内容声明（与 Steam 商店页完全一致）</h3>
+        <button class="btn btn-secondary btn-sm" onclick="copyText('txt-ai', this)">一键复制</button>
+      </div>
+      <div id="txt-ai" class="copy-block">
+        <p>本作的所有美术、音乐与音效均源自生成式AI输出。随后，我们两人团队亲自将美术重制为游戏内的像素画，逐一检查并修正，同时也对音乐和音效进行了剪辑与打磨。商店宣传图同样基于AI图像制作。各语言翻译由AI制作。游玩过程中不会由AI实时生成任何内容。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. GIFs -->
+  <section id="gifs">
+    <div class="sec-head">
+      <h2>3. 实机动图（GIF 预览 &amp; 直连下载）</h2>
+    </div>
+    <p class="sec-desc">以下均为 1.0 倍速原速实机录制，适合直接嵌入资讯文章、B站动态或作为视频素材参考（当前为韩文开发版界面，简中实机素材将随试玩版同步更新）。</p>
+    <div class="grid-2">
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/gifs/G2_nudge_reversal_boom_lite_640x360.gif')">
+          <img loading="lazy" src="assets/gifs/G2_nudge_reversal_boom_lite_640x360.gif" alt="推动转轴连锁爆破 GIF" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">拉杆 → 推动转轴（Nudge）连锁爆破</div>
+            <div class="asset-sub">640×360 · 1.0x 原速 · 5.58 MB — 第 3 列下推 1 格，伤害由 159 跃升至 234 一击破城</div>
+          </div>
+          <div class="asset-foot">
+            <a class="btn btn-secondary btn-sm" href="assets/gifs/G2_nudge_reversal_boom_lite_640x360.gif" download>下载 GIF</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/gifs/G1_machine_6parts_craft_lite_640x360.gif')">
+          <img loading="lazy" src="assets/gifs/G1_machine_6parts_craft_lite_640x360.gif" alt="6零件槽改造与涂装 GIF" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">6 个零件槽（含涂装）机器改造实机</div>
+            <div class="asset-sub">640×360 · 5.16 MB — 依次装配零件并应用黄金涂装，实时改变老虎机规则</div>
+          </div>
+          <div class="asset-foot">
+            <a class="btn btn-secondary btn-sm" href="assets/gifs/G1_machine_6parts_craft_lite_640x360.gif" download>下载 GIF</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/gifs/G4_bag_card_pick.gif')">
+          <img loading="lazy" src="assets/gifs/G4_bag_card_pick.gif" alt="卡袋构筑三选一 GIF" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">卡袋构筑：战利品三选一加入卡袋</div>
+            <div class="asset-sub">960×540 · 1.0x 原速 · 2.31 MB — 稀有 / 史诗 / 传说卡牌挑选并入袋</div>
+          </div>
+          <div class="asset-foot">
+            <a class="btn btn-secondary btn-sm" href="assets/gifs/G4_bag_card_pick.gif" download>下载 GIF</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb" onclick="openLightbox('assets/gifs/B3_betty_poke_bubblegum.gif')">
+          <img loading="lazy" src="assets/gifs/B3_betty_poke_bubblegum.gif" alt="老虎机恶魔贝蒂互动 GIF" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">老虎机恶魔贝蒂（Betty）趣味互动</div>
+            <div class="asset-sub">628×442 · 1.37 MB — 点击戳戳反应与无聊吹泡泡糖动画</div>
+          </div>
+          <div class="asset-foot">
+            <a class="btn btn-secondary btn-sm" href="assets/gifs/B3_betty_poke_bubblegum.gif" download>下载 GIF</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Key Art & Logos -->
+  <section id="keyart">
+    <div class="sec-head">
+      <h2>4. 主视觉图、商店宣传图与透明 Logo</h2>
+    </div>
+    <p class="sec-desc">点击图片可全屏放大查看，点击下方按钮即可直连下载原始无损 PNG/JPG 文件。</p>
+    <div class="grid-3">
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/keyart/breakingdom_keyart_notext_3840x1240.png')">
+          <img loading="lazy" src="assets/keyart/breakingdom_keyart_notext_3840x1240.png" alt="无文字主视觉图 3840x1240" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">无文字超清主视觉图（封面首选）</div>
+            <div class="asset-sub">3840×1240 PNG · 8.38 MB · 零文字方便自由裁切</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/keyart/breakingdom_keyart_notext_3840x1240.png" download>下载 PNG</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/keyart/breakingdom_main_capsule_1232x706.png')">
+          <img loading="lazy" src="assets/keyart/breakingdom_main_capsule_1232x706.png" alt="主宣传图 1232x706" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">主宣传图（含 Logo · 资讯头图推荐）</div>
+            <div class="asset-sub">1232×706 PNG · 1.58 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/keyart/breakingdom_main_capsule_1232x706.png" download>下载 PNG</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/keyart/breakingdom_header_capsule_920x430.png')">
+          <img loading="lazy" src="assets/keyart/breakingdom_header_capsule_920x430.png" alt="横幅头图 920x430" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">横幅列表图（Header Capsule）</div>
+            <div class="asset-sub">920×430 PNG · 0.75 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/keyart/breakingdom_header_capsule_920x430.png" download>下载 PNG</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb" onclick="openLightbox('assets/keyart/breakingdom_vertical_capsule_748x896.png')">
+          <img loading="lazy" src="assets/keyart/breakingdom_vertical_capsule_748x896.png" alt="竖版宣传图 748x896" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">竖版卡片图（移动端推荐）</div>
+            <div class="asset-sub">748×896 PNG · 1.30 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/keyart/breakingdom_vertical_capsule_748x896.png" download>下载 PNG</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb" onclick="openLightbox('assets/keyart/breakingdom_library_capsule_600x900.png')">
+          <img loading="lazy" src="assets/keyart/breakingdom_library_capsule_600x900.png" alt="2:3 封面图 600x900" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">2:3 游戏库封面（资料库/词条用）</div>
+            <div class="asset-sub">600×900 PNG · 1.07 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/keyart/breakingdom_library_capsule_600x900.png" download>下载 PNG</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb checker" onclick="openLightbox('assets/logos/breakingdom_logo_transparent_1280x720.png')">
+          <img loading="lazy" src="assets/logos/breakingdom_logo_transparent_1280x720.png" alt="透明背景 Logo 1280x720" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">透明背景官方 Logo（视频封面合成用）</div>
+            <div class="asset-sub">1280×720 透明 PNG · 0.57 MB</div>
+          </div>
+          <div class="asset-foot">
+            <a class="btn btn-secondary btn-sm" href="assets/logos/breakingdom_logo_transparent_1280x720.png" download>下载 PNG</a>
+            <a class="btn btn-secondary btn-sm" href="assets/logos/breakingdom_app_icon_184x184.jpg" download>图标 JPG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Screenshots -->
+  <section id="screenshots">
+    <div class="sec-head">
+      <h2>5. 实机游戏截图（1920×1080 PNG · 共 7 张）</h2>
+    </div>
+    <div class="alert">
+      <strong>使用提示：</strong>① 当前 7 张截图为开发中的韩文界面实机画面，简体中文与英语等本地化实机截图将在 2027年1月27日 试玩版上线前同步替换。② 截图 <strong><code>05_conquest</code>（王国地图）</strong> 展示了正式版专属王国名称——如仅撰写<strong>试玩版专题报道</strong>，请使用其余 6 张截图（<code>01</code>、<code>02</code>、<code>03</code>、<code>04</code>、<code>06</code>、<code>07</code>）。
+    </div>
+    <div class="grid-3">
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/screenshots/breakingdom_ss_01_assault_1920x1080.png')">
+          <img loading="lazy" src="assets/screenshots/breakingdom_ss_01_assault_1920x1080.png" alt="01 攻城实机" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">01 · 5×4 满盘攻城与恶魔贝蒂</div>
+            <div class="asset-sub">1920×1080 PNG · 0.42 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/screenshots/breakingdom_ss_01_assault_1920x1080.png" download>下载原图</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/screenshots/breakingdom_ss_02_count_1920x1080.png')">
+          <img loading="lazy" src="assets/screenshots/breakingdom_ss_02_count_1920x1080.png" alt="02 协同结算" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">02 · 相邻协同数值叠加与破城瞬间</div>
+            <div class="asset-sub">1920×1080 PNG · 0.43 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/screenshots/breakingdom_ss_02_count_1920x1080.png" download>下载原图</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/screenshots/breakingdom_ss_03_army_1920x1080.png')">
+          <img loading="lazy" src="assets/screenshots/breakingdom_ss_03_army_1920x1080.png" alt="03 大军压境" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">03 · 多种魔族兵种大规模行军冲锋</div>
+            <div class="asset-sub">1920×1080 PNG · 0.46 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/screenshots/breakingdom_ss_03_army_1920x1080.png" download>下载原图</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/screenshots/breakingdom_ss_04_gold_1920x1080.png')">
+          <img loading="lazy" src="assets/screenshots/breakingdom_ss_04_gold_1920x1080.png" alt="04 金币流派爆发" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">04 · 金币流派协同与黄金大军</div>
+            <div class="asset-sub">1920×1080 PNG · 0.49 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/screenshots/breakingdom_ss_04_gold_1920x1080.png" download>下载原图</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/screenshots/breakingdom_ss_05_conquest_1920x1080.png')">
+          <span class="badge-warn">仅正式版报道使用</span>
+          <img loading="lazy" src="assets/screenshots/breakingdom_ss_05_conquest_1920x1080.png" alt="05 王国征服地图" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">05 · 王国征服地图（试玩版报道请跳过）</div>
+            <div class="asset-sub">1920×1080 PNG · 0.07 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/screenshots/breakingdom_ss_05_conquest_1920x1080.png" download>下载原图</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/screenshots/breakingdom_ss_06_boss_1920x1080.png')">
+          <img loading="lazy" src="assets/screenshots/breakingdom_ss_06_boss_1920x1080.png" alt="06 王城 Boss 演出" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">06 · 第 8 领地王城 Boss 二阶段演出</div>
+            <div class="asset-sub">1920×1080 PNG · 0.61 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/screenshots/breakingdom_ss_06_boss_1920x1080.png" download>下载原图</a></div>
+        </div>
+      </div>
+
+      <div class="asset-card">
+        <div class="asset-thumb cover" onclick="openLightbox('assets/screenshots/breakingdom_ss_07_spoils_1920x1080.png')">
+          <img loading="lazy" src="assets/screenshots/breakingdom_ss_07_spoils_1920x1080.png" alt="07 战利品选卡界面" />
+        </div>
+        <div class="asset-meta">
+          <div>
+            <div class="asset-title">07 · 战利品卡牌选择界面</div>
+            <div class="asset-sub">1920×1080 PNG · 0.10 MB</div>
+          </div>
+          <div class="asset-foot"><a class="btn btn-secondary btn-sm" href="assets/screenshots/breakingdom_ss_07_spoils_1920x1080.png" download>下载原图</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. License -->
+  <section id="license">
+    <div class="sec-head">
+      <h2>6. 媒体报道及视频创作、直播、变现许可</h2>
+    </div>
+    <div class="card">
+      <p style="margin-top:0;"><strong>JojiBrothers</strong> 正式授权各类游戏媒体、专栏作者、评测者及视频/直播创作者（无论个人、MCN 还是企业机构）自由使用本资料包中的所有图片、Logo、动图、视频素材以及 <strong>《摇人攻城 Breakingdom》</strong> 的实机游戏画面与音频，用于新闻报道、评测、攻略、实况视频、短视频剪辑、直播及封面制作（涵盖哔哩哔哩、YouTube、Twitch、抖音等平台），并允许通过平台广告分成、充电/打赏等方式正常变现。无需提前申请授权，标注版权信息（<code>© 2026 JojiBrothers</code>）即可。</p>
+      <p style="margin-bottom:0;color:var(--muted);font-size:13.5px;">关于团队：JojiBrothers 是一支来自韩国的 2 人独立游戏开发团队，专注于打造构筑清晰、连锁爆发感十足的策略肉鸽游戏。《摇人攻城 Breakingdom》由 JojiBrothers 在 Steam 平台自主发行。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 JojiBrothers · 《摇人攻城 Breakingdom》官方媒体资料包（中国大陆直连镜像）
+</footer>
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img" src="" alt="Preview" />
+</div>
+
+<script>
+  function openLightbox(src) {
+    var lb = document.getElementById('lightbox');
+    var img = document.getElementById('lightbox-img');
+    img.src = src;
+    lb.classList.add('open');
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeLightbox();
+  });
+  function copyText(id, btn) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var text = el.innerText.trim();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function() {
+        var orig = btn.textContent;
+        btn.textContent = '已复制 ✓';
+        btn.style.borderColor = '#58c98a';
+        btn.style.color = '#58c98a';
+        setTimeout(function() {
+          btn.textContent = orig;
+          btn.style.borderColor = '';
+          btn.style.color = '';
+        }, 1600);
+      });
+    }
+  }
+</script>
+</body>
+</html>
