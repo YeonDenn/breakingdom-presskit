@@ -1,7 +1,7 @@
 # Breakingdom — プレスキット（日本語）
 
 > **レバーを一回引けば百万の大軍が押し寄せる、攻城スロットマシン・ローグライク・デッキ構築ゲーム**  
-> 更新日：2026年12月8日 ／ 開発・パブリッシャー：JojiBrothers
+> 更新日：2026年12月14日 ／ 開発・パブリッシャー：JojiBrothers
 
 ---
 
@@ -21,11 +21,11 @@
 | **価格** | 未定（TBD） |
 | **最低動作環境** | Windows 10（64-bit）／ Dual-core 2.0 GHz ／ 4 GB RAM ／ OpenGL 2.1 対応 GPU ／ 空き容量 200 MB |
 | **推奨動作環境** | Windows 10・11（64-bit）／ Quad-core 2.5 GHz ／ 8 GB RAM ／ OpenGL 3.3 対応 GPU ／ 空き容量 200 MB |
-| **Steam ストアページ（ウィッシュリスト）** | `[TBD: STEAM_MAIN_URL — 2026年12月11〜14日頃公開予定（App 5797470）]` |
+| **Steam ストアページ（ウィッシュリスト）** | https://store.steampowered.com/app/5797470/?l=japanese&utm_source=presskit&utm_medium=doc&utm_campaign=beat1_store&utm_content=ja （2026年12月15日公開） |
 | **Steam 体験版ページ** | `[TBD: STEAM_DEMO_URL — 2027年1月27日 体験版配信と同時に公開（App 5805560）]` |
-| **公式トレーラー** | `[TBD: TRAILER_YOUTUBE_URL — 2026年12月11〜14日頃公開予定]` |
-| **メディア素材ダウンロード** | `[TBD: PRESSKIT_DRIVE_URL — Google Drive 公開フォルダ]` |
-| **報道・ビジネスお問い合わせ** | `[TBD: PRESS_EMAIL — 2026年12月11日頃 専用窓口開設予定]` |
+| **公式トレーラー** | `[TBD: TRAILER_YOUTUBE_URL — 2026年12月15日公開予定]` |
+| **メディア素材ダウンロード** | https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing |
+| **報道・ビジネスお問い合わせ** | `press@jojibrothers.com` |
 | **公式SNS・コミュニティ** | YouTube：`[TBD: YOUTUBE_URL]` ／ X：`[TBD: X_URL (@jojibrothers)]` ／ Instagram：`[TBD: INSTAGRAM_URL (@jojibrothers)]` ／ TikTok：`[TBD: TIKTOK_URL (@jojibrothers)]` ／ Discord：`[TBD: DISCORD_INVITE_URL — 2026年12月18〜20日頃開設予定]` |
 | **配信・動画投稿ガイドライン** | https://note.com/jojibrothers/n/n031a43b3bc06 （`note.com/jojibrothers` 公式固定記事） |
 
@@ -78,7 +78,7 @@
 
 **JojiBrothers**は、韓国を拠点とする2人組のインディーゲーム開発チームです。爽快なコンボの連鎖と手応えのある戦略構築を両立させたゲームづくりを目指し、企画・開発・ドット絵調整・パブリッシングまでを2名で一貫して手掛けています。**Breakingdom**はJojiBrothersがセルフパブリッシングで贈るPC向け戦略ローグライク作品です。
 
-- **お問い合わせ：** `[TBD: PRESS_EMAIL]`
+- **お問い合わせ：** `press@jojibrothers.com`
 - **公式SNS：** `@jojibrothers`（YouTube / X / Instagram / TikTok）
 - **スタジオ公式Discord：** `[TBD: DISCORD_INVITE_URL]`
 
@@ -86,9 +86,9 @@
 
 ## 7. メディア素材および報道・配信利用許諾
 
-### 収録メディア素材（`[TBD: PRESSKIT_DRIVE_URL]`）
-- **文字なし高解像度キーアート**（3840×1240 PNG）および**ストアカプセル4種**（メイン 1232×706、ヘッダー 920×430、縦長 748×896、カバー 600×900）
-- **透過背景 公式ロゴ**（1280×720 PNG）およびアイコン（184×184 JPG、256×256 ICO）
+### 収録メディア素材（https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing）
+- **文字なし高解像度キーアート**（3840×1240 PNG）および**ストアカプセル4種（日本語ロゴ版『BreaKingdom / ブレイキングダム』・グローバル英語版・簡体字中国語版の3地域セット）**（メイン 1232×706、ヘッダー 920×430、縦長 748×896、カバー 600×900）
+- **透過背景 公式ロゴ（日本語版・英語版・簡体字中国語版の3種）**（高解像度マスター透過PNG＋1280×720透過PNG）およびアイコン（184×184 JPG、256×256 ICO）
 - **ゲームプレイ・スクリーンショット7点**（1920×1080 PNG）  
   *※ご注意：スクリーンショット `05_conquest`（王国マップ）には製品版で登場する王国名が含まれています。**体験版のみを取り上げる記事・動画では `05` を除いた6点（`01`・`02`・`03`・`04`・`06`・`07`）**をご使用ください。*
 - **公式トレーラーおよび5秒GIFクリップ**（※完成次第、同一フォルダへ追加予定）

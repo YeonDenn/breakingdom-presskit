@@ -1,7 +1,7 @@
 # Breakingdom — Press Kit (English)
 
 > **A slot machine roguelike deckbuilder where one pull of the lever unleashes an army against the castle walls.**  
-> Last Updated: 2026-12-07 · Developer / Publisher: JojiBrothers
+> Last Updated: 2026-12-14 · Developer / Publisher: JojiBrothers
 
 ---
 
@@ -21,11 +21,11 @@
 | **Price** | TBD |
 | **Minimum Specs** | Windows 10 (64-bit) / Dual-core 2.0 GHz / 4 GB RAM / OpenGL 2.1 compatible GPU / 200 MB storage |
 | **Recommended Specs** | Windows 10 or 11 (64-bit) / Quad-core 2.5 GHz / 8 GB RAM / OpenGL 3.3 compatible GPU / 200 MB storage |
-| **Steam Store Page (Wishlist)** | `[TBD: STEAM_MAIN_URL — live ~Dec 11–14, 2026 (App 5797470)]` |
+| **Steam Store Page (Wishlist)** | https://store.steampowered.com/app/5797470/?l=english&utm_source=presskit&utm_medium=doc&utm_campaign=beat1_store&utm_content=en *(goes public Dec 15, 2026)* |
 | **Steam Demo Page** | `[TBD: STEAM_DEMO_URL — goes public Jan 27, 2027 alongside the playable demo (App 5805560)]` |
-| **Official Trailer** | `[TBD: TRAILER_YOUTUBE_URL — live ~Dec 11–14, 2026]` |
-| **Media Assets Download** | `[TBD: PRESSKIT_DRIVE_URL — Google Drive public folder]` |
-| **Press & Business Contact** | `[TBD: PRESS_EMAIL — dedicated press email opening ~Dec 11, 2026]` |
+| **Official Trailer** | `[TBD: TRAILER_YOUTUBE_URL — live Dec 15, 2026]` |
+| **Media Assets Download** | https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing |
+| **Press & Business Contact** | `press@jojibrothers.com` |
 | **Social & Community** | YouTube: `[TBD: YOUTUBE_URL]` · X: `[TBD: X_URL (@jojibrothers)]` · Instagram: `[TBD: INSTAGRAM_URL (@jojibrothers)]` · TikTok: `[TBD: TIKTOK_URL (@jojibrothers)]` · Discord: `[TBD: DISCORD_INVITE_URL — opening Dec 18–20, 2026]` |
 
 ---
@@ -77,7 +77,7 @@ All of the game's art, music and sound effects started from generative AI output
 
 **JojiBrothers** is a two-person indie game development team from South Korea focused on tight, high-impact strategy roguelikes where smart builds snowball into explosive chain reactions. The two developers handle design, engineering, pixel art adaptation, and publishing directly. **Breakingdom** is self-published by JojiBrothers on Steam.
 
-- **Press & Business Contact:** `[TBD: PRESS_EMAIL]`
+- **Press & Business Contact:** `press@jojibrothers.com`
 - **Official Socials:** `@jojibrothers` (YouTube / X / Instagram / TikTok)
 - **Studio Discord:** `[TBD: DISCORD_INVITE_URL]`
 
@@ -85,9 +85,9 @@ All of the game's art, music and sound effects started from generative AI output
 
 ## 7. Media Assets & Press / Creator Permission
 
-### Included Media Assets (`[TBD: PRESSKIT_DRIVE_URL]`)
-- **Clean Textless Key Art** (3840×1240 PNG) and **4 Store Capsules** (Main 1232×706, Header 920×430, Vertical 748×896, Cover 600×900)
-- **Transparent Official Logo** (1280×720 PNG) and Icons (184×184 JPG, 256×256 ICO)
+### Included Media Assets (https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing)
+- **Clean Textless Key Art** (3840×1240 PNG) and **4 Store Capsules across 3 Regional Editions** (Main 1232×706, Header 920×430, Vertical 748×896, Cover 600×900 — Global English `BreaKingdom`, Simplified Chinese `摇人攻城`, and Japanese `ブレイキングダム`)
+- **Transparent Official Logos across 3 Regional Editions** (full-resolution master transparent PNGs + 1280×720 transparent PNGs in EN, ZH-Hans, and JA) and Icons (184×184 JPG, 256×256 ICO)
 - **7 Gameplay Screenshots** (1920×1080 PNG)  
   *Note: Screenshot `05_conquest` (kingdom map) displays full-game kingdom names. For **demo-only coverage**, please use the 6 screenshots excluding `05` (`01`, `02`, `03`, `04`, `06`, `07`).*
 - **Official Gameplay Trailer & 5-Second GIFs** *(added to the same folder as they finalize)*

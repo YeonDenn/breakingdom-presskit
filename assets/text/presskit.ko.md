@@ -1,7 +1,7 @@
 # Breakingdom — 프레스킷 (한국어)
 
 > **레버 한 번에 백만대군이 쏟아지는 공성 슬롯머신 로그라이크 덱빌더**  
-> 문서 기준일: 2026-12-07 · 개발/배급: JojiBrothers
+> 문서 기준일: 2026-12-14 · 개발/배급: JojiBrothers
 
 ---
 
@@ -21,11 +21,11 @@
 | **가격** | 미정 (TBD) |
 | **최소 사양** | Windows 10 (64-bit) / Dual-core 2.0 GHz / 4 GB RAM / OpenGL 2.1 호환 GPU / 저장 공간 200 MB |
 | **권장 사양** | Windows 10·11 (64-bit) / Quad-core 2.5 GHz / 8 GB RAM / OpenGL 3.3 호환 GPU / 저장 공간 200 MB |
-| **Steam 본편 페이지 (위시리스트)** | `[TBD: STEAM_MAIN_URL — ~12/11–14 상점 공개 후 기입 (App 5797470)]` |
+| **Steam 본편 페이지 (위시리스트)** | https://store.steampowered.com/app/5797470/?l=koreana&utm_source=presskit&utm_medium=doc&utm_campaign=beat1_store&utm_content=ko *(2026-12-15 공개)* |
 | **Steam 데모 페이지** | `[TBD: STEAM_DEMO_URL — 2027-01-27 데모 출시와 동시에 공개 (App 5805560)]` |
-| **공식 트레일러** | `[TBD: TRAILER_YOUTUBE_URL — ~12/11–14 공개 후 기입]` |
-| **미디어 자산 다운로드** | `[TBD: PRESSKIT_DRIVE_URL — Google Drive 공개 폴더]` |
-| **프레스·비즈니스 문의** | `[TBD: PRESS_EMAIL — ~12/11 아웃리치 전용 이메일 개설 후 기입]` |
+| **공식 트레일러** | `[TBD: TRAILER_YOUTUBE_URL — 2026-12-15 공개 후 기입]` |
+| **미디어 자산 다운로드** | https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing |
+| **프레스·비즈니스 문의** | `press@jojibrothers.com` |
 | **공식 채널** | YouTube: `[TBD: YOUTUBE_URL]` · X: `[TBD: X_URL (@jojibrothers)]` · Instagram: `[TBD: INSTAGRAM_URL (@jojibrothers)]` · TikTok: `[TBD: TIKTOK_URL (@jojibrothers)]` · Discord: `[TBD: DISCORD_INVITE_URL — 12/18–20 개설 예정]` |
 
 ---
@@ -77,7 +77,7 @@
 
 **JojiBrothers**는 대한민국의 2인 인디 게임 개발 팀입니다. "한 번의 결정이 시원한 연쇄와 압도적인 스케일로 터지는 전략 게임"을 만드는 것을 목표로, 기획·개발·아트·운영 전 과정을 두 사람이 함께 제작하고 있습니다. **Breakingdom**은 JojiBrothers가 자체 배급하는 PC 전략 로그라이크 타이틀입니다.
 
-- **문의 이메일:** `[TBD: PRESS_EMAIL]`
+- **문의 이메일:** `press@jojibrothers.com`
 - **공식 SNS:** `@jojibrothers` (YouTube / X / Instagram / TikTok)
 - **스튜디오 Discord:** `[TBD: DISCORD_INVITE_URL]`
 
@@ -85,9 +85,9 @@
 
 ## 7. 미디어 자산 & 언론·크리에이터 사용 허가
 
-### 제공 미디어 자산 (`[TBD: PRESSKIT_DRIVE_URL]`)
-- **글자 없는 고해상도 키아트** (3840×1240 PNG) 및 **상점 캡슐 4종** (메인 1232×706, 헤더 920×430, 세로 748×896, 커버 600×900)
-- **투명 배경 공식 로고** (1280×720 PNG) 및 아이콘 (184×184 JPG, 256×256 ICO)
+### 제공 미디어 자산 (https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing)
+- **글자 없는 고해상도 키아트** (3840×1240 PNG) 및 **상점 캡슐 4종 × 3개 권역 세트** (메인 1232×706, 헤더 920×430, 세로 748×896, 커버 600×900 — 글로벌 영문 `BreaKingdom` / 중국어 간체 `摇人攻城` / 일본어 `ブレイキングダム`)
+- **투명 배경 공식 로고 3개 권역 세트** (고해상도 마스터 투명 PNG + 1280×720 투명 PNG — 영문·중국어 간체·일본어) 및 아이콘 (184×184 JPG, 256×256 ICO)
 - **게임플레이 스크린샷 7장** (1920×1080 PNG)  
   *※ 주의: 스크린샷 `05_conquest`(왕국 지도)에는 정식판 전용 왕국 이름들이 포함되어 있으므로, **데모 전용 기사·안내에서는 05번을 제외한 6장(`01`·`02`·`03`·`04`·`06`·`07`)**을 사용해 주세요.*
 - **공식 트레일러 및 5초 GIF 클립** *(준비 완료 시 동일 폴더에 순차 추가)*

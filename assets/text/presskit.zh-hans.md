@@ -1,7 +1,7 @@
 # 摇人攻城 Breakingdom — 媒体资料包（简体中文）
 
 > **拉一下拉杆，百万大军倾巢而出的老虎机 Roguelike 攻城卡组构筑游戏**  
-> 更新日期：2026-12-07 · 开发/发行：JojiBrothers
+> 更新日期：2026-12-14 · 开发/发行：JojiBrothers
 
 ---
 
@@ -21,12 +21,12 @@
 | **售价** | 待定（TBD） |
 | **最低配置** | Windows 10 (64-bit) / 双核 2.0 GHz / 4 GB 内存 / 支持 OpenGL 2.1 的显卡 / 200 MB 可用空间 |
 | **推荐配置** | Windows 10 或 11 (64-bit) / 四核 2.5 GHz / 8 GB 内存 / 支持 OpenGL 3.3 的显卡 / 200 MB 可用空间 |
-| **Steam 商店页（添加愿望单）** | `[TBD: STEAM_MAIN_URL — 预计 2026-12-11 至 12-14 公开（App 5797470）]` |
+| **Steam 商店页（添加愿望单）** | https://store.steampowered.com/app/5797470/?l=schinese&utm_source=presskit&utm_medium=doc&utm_campaign=beat1_store&utm_content=zh_hans （2026年12月15日公开） |
 | **Steam 试玩版页面** | `[TBD: STEAM_DEMO_URL — 将于 2027-01-27 随试玩版同步公开（App 5805560）]` |
-| **官方宣传片** | `[TBD: TRAILER_YOUTUBE_URL — 预计 2026-12-11 至 12-14 公开]` |
-| **媒体素材下载（中国大陆直连）** | `https://yeondenn.github.io/breakingdom-presskit/ （ZIP 直链：https://yeondenn.github.io/breakingdom-presskit/Breakingdom_PressKit_CN_v1.zip）` |
-| **媒体素材下载（海外备用）** | `[TBD: PRESSKIT_DRIVE_URL — Google Drive 公开文件夹]` |
-| **媒体与商务联系** | `[TBD: PRESS_EMAIL — 预计 2026-12-11 开通专用邮箱]` |
+| **官方宣传片** | `[TBD: TRAILER_YOUTUBE_URL — 2026-12-15 公开]` |
+| **媒体素材下载（中国大陆直连）** | https://yeondenn.github.io/breakingdom-presskit/ （完整 ZIP 直链：https://yeondenn.github.io/breakingdom-presskit/Breakingdom_PressKit_CN_v1.zip ） |
+| **媒体素材下载（海外备用）** | https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing |
+| **媒体与商务联系** | `press@jojibrothers.com` |
 | **官方账号与社区** | YouTube：`[TBD: YOUTUBE_URL]` · X：`[TBD: X_URL (@jojibrothers)]` · Instagram：`[TBD: INSTAGRAM_URL (@jojibrothers)]` · TikTok：`[TBD: TIKTOK_URL (@jojibrothers)]` · Discord：`[TBD: DISCORD_INVITE_URL — 预计 2026-12-18 至 12-20 开放]` |
 
 ---
@@ -78,7 +78,7 @@
 
 **JojiBrothers** 是一支来自韩国的2人独立游戏开发团队，专注于打造构筑清晰、连锁爆发感十足的策略 Roguelike 游戏。团队两人共同负责游戏设计、程序开发、像素画重制与自主发行。**《摇人攻城 Breakingdom》**由 JojiBrothers 在 Steam 平台自主发行。
 
-- **媒体与商务邮箱：** `[TBD: PRESS_EMAIL]`
+- **媒体与商务邮箱：** `press@jojibrothers.com`
 - **官方社交账号：** `@jojibrothers`（YouTube / X / Instagram / TikTok）
 - **工作室 Discord：** `[TBD: DISCORD_INVITE_URL]`
 
@@ -86,9 +86,9 @@
 
 ## 7. 媒体素材与媒体/创作者使用许可
 
-### 包含的媒体素材（中国大陆直连：`https://yeondenn.github.io/breakingdom-presskit/`）
-- **无文字高清主视觉图**（3840×1240 PNG）及 **4张商店宣传图**（主图 1232×706、横幅 920×430、竖图 748×896、封面 600×900）
-- **透明背景官方 Logo**（1280×720 PNG）及图标（184×184 JPG、256×256 ICO）
+### 包含的媒体素材（中国大陆直连：https://yeondenn.github.io/breakingdom-presskit/ ）
+- **无文字高清主视觉图**（3840×1240 PNG）及 **4张商店宣传图（简体中文《摇人攻城 / BreaKingdom》、国际英文版、日文版共 3 套地区版本）**（主图 1232×706、横幅 920×430、竖图 748×896、封面 600×900）
+- **透明背景官方 Logo（简体中文版、英文版、日文版共 3 套）**（高分辨率无损透明 PNG + 1280×720 透明 PNG）及图标（184×184 JPG、256×256 ICO）
 - **7张实机游戏截图**（1920×1080 PNG）  
   *注：截图 `05_conquest`（王国地图）包含正式版专属王国名称。如仅撰写或制作**试玩版相关报道与视频**，请使用不含 `05` 的其余 6 张截图（`01`、`02`、`03`、`04`、`06`、`07`）。*
 - **官方实机预告片与 5 秒动图（GIF）** *（定稿后将同步更新至同一目录）*
