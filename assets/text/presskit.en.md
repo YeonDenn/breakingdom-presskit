@@ -88,6 +88,7 @@ All of the game's art, music and sound effects started from generative AI output
 ### Included Media Assets (https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing)
 - **Clean Textless Key Art** (3840×1240 PNG) and **4 Store Capsules across 3 Regional Editions** (Main 1232×706, Header 920×430, Vertical 748×896, Cover 600×900 — Global English `BreaKingdom`, Simplified Chinese `摇人攻城`, and Japanese `ブレイキングダム`)
 - **Transparent Official Logos across 3 Regional Editions** (full-resolution master transparent PNGs + 1280×720 transparent PNGs in EN, ZH-Hans, and JA) and Icons (184×184 JPG, 256×256 ICO)
+- **Commander Betty Character Cutouts & Thumbnail Stickers (4 Poses × 2 Variants = 8 PNGs)** — both **clean transparent background cutouts (`RGBA`)** and **ready-to-drop white-bordered YouTube sticker PNGs (`RGBA`)** for video thumbnails and article banners
 - **7 Gameplay Screenshots** (1920×1080 PNG)  
   *Note: Screenshot `05_conquest` (kingdom map) displays full-game kingdom names. For **demo-only coverage**, please use the 6 screenshots excluding `05` (`01`, `02`, `03`, `04`, `06`, `07`).*
 - **Official Gameplay Trailer & 5-Second GIFs** *(added to the same folder as they finalize)*
