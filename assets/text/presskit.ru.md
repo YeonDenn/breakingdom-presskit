@@ -25,7 +25,7 @@
 | **Страница демоверсии в Steam** | `[TBD: STEAM_DEMO_URL — откроется 27.01.2027 одновременно с выходом демо (App 5805560)]` |
 | **Официальный трейлер** | `[TBD: TRAILER_YOUTUBE_URL — публикация 15.12.2026]` |
 | **Скачать медиа-материалы** | https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing |
-| **Контакты для прессы и партнёров** | `press@jojibrothers.com` |
+| **Контакты для прессы и партнёров** | `contact@jojibrothers.com` |
 | **Официальные каналы** | YouTube: `[TBD: YOUTUBE_URL]` · X: `[TBD: X_URL (@jojibrothers)]` · Instagram: `[TBD: INSTAGRAM_URL (@jojibrothers)]` · TikTok: `[TBD: TIKTOK_URL (@jojibrothers)]` · Discord: `[TBD: DISCORD_INVITE_URL — открытие ~18–20.12.2026]` |
 
 ---
@@ -77,7 +77,7 @@
 
 **JojiBrothers** — инди-команда из двух разработчиков из Южной Кореи. Мы создаём компактные стратегические рогалики, где продуманные билды разгоняются до масштабных цепных реакций. Всю разработку — от геймдизайна и кода до переработки пиксель-арта и самостоятельного издания — мы ведём вдвоём. **Breakingdom** выходит в Steam силами самой студии JojiBrothers.
 
-- **Контакты для прессы:** `press@jojibrothers.com`
+- **Контакты для прессы:** `contact@jojibrothers.com`
 - **Официальные соцсети:** `@jojibrothers` (YouTube / X / Instagram / TikTok)
 - **Discord студии:** `[TBD: DISCORD_INVITE_URL]`
 

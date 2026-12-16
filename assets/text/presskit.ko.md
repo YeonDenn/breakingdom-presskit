@@ -25,7 +25,7 @@
 | **Steam 데모 페이지** | `[TBD: STEAM_DEMO_URL — 2027-01-27 데모 출시와 동시에 공개 (App 5805560)]` |
 | **공식 트레일러** | `[TBD: TRAILER_YOUTUBE_URL — 2026-12-15 공개 후 기입]` |
 | **미디어 자산 다운로드** | https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing |
-| **프레스·비즈니스 문의** | `press@jojibrothers.com` |
+| **프레스·비즈니스 문의** | `contact@jojibrothers.com` |
 | **공식 채널** | YouTube: `[TBD: YOUTUBE_URL]` · X: `[TBD: X_URL (@jojibrothers)]` · Instagram: `[TBD: INSTAGRAM_URL (@jojibrothers)]` · TikTok: `[TBD: TIKTOK_URL (@jojibrothers)]` · Discord: `[TBD: DISCORD_INVITE_URL — 12/18–20 개설 예정]` |
 
 ---
@@ -77,7 +77,7 @@
 
 **JojiBrothers**는 대한민국의 2인 인디 게임 개발 팀입니다. "한 번의 결정이 시원한 연쇄와 압도적인 스케일로 터지는 전략 게임"을 만드는 것을 목표로, 기획·개발·아트·운영 전 과정을 두 사람이 함께 제작하고 있습니다. **Breakingdom**은 JojiBrothers가 자체 배급하는 PC 전략 로그라이크 타이틀입니다.
 
-- **문의 이메일:** `press@jojibrothers.com`
+- **문의 이메일:** `contact@jojibrothers.com`
 - **공식 SNS:** `@jojibrothers` (YouTube / X / Instagram / TikTok)
 - **스튜디오 Discord:** `[TBD: DISCORD_INVITE_URL]`
 

@@ -26,7 +26,7 @@
 | **官方宣传片** | `[TBD: TRAILER_YOUTUBE_URL — 2026-12-15 公开]` |
 | **媒体素材下载（中国大陆直连）** | https://yeondenn.github.io/breakingdom-presskit/ （完整 ZIP 直链：https://yeondenn.github.io/breakingdom-presskit/Breakingdom_PressKit_CN_v1.zip ） |
 | **媒体素材下载（海外备用）** | https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing |
-| **媒体与商务联系** | `press@jojibrothers.com` |
+| **媒体与商务联系** | `contact@jojibrothers.com` |
 | **官方账号与社区** | YouTube：`[TBD: YOUTUBE_URL]` · X：`[TBD: X_URL (@jojibrothers)]` · Instagram：`[TBD: INSTAGRAM_URL (@jojibrothers)]` · TikTok：`[TBD: TIKTOK_URL (@jojibrothers)]` · Discord：`[TBD: DISCORD_INVITE_URL — 预计 2026-12-18 至 12-20 开放]` |
 
 ---
@@ -78,7 +78,7 @@
 
 **JojiBrothers** 是一支来自韩国的2人独立游戏开发团队，专注于打造构筑清晰、连锁爆发感十足的策略 Roguelike 游戏。团队两人共同负责游戏设计、程序开发、像素画重制与自主发行。**《摇人攻城 Breakingdom》**由 JojiBrothers 在 Steam 平台自主发行。
 
-- **媒体与商务邮箱：** `press@jojibrothers.com`
+- **媒体与商务邮箱：** `contact@jojibrothers.com`
 - **官方社交账号：** `@jojibrothers`（YouTube / X / Instagram / TikTok）
 - **工作室 Discord：** `[TBD: DISCORD_INVITE_URL]`
 

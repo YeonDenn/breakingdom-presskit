@@ -1,7 +1,7 @@
 # Breakingdom — Press Kit (English)
 
 > **A slot machine roguelike deckbuilder where one pull of the lever unleashes an army against the castle walls.**  
-> Last Updated: 2026-12-14 · Developer / Publisher: JojiBrothers
+> Last Updated: 2026-12-16 · Developer / Publisher: JojiBrothers
 
 ---
 
@@ -23,9 +23,9 @@
 | **Recommended Specs** | Windows 10 or 11 (64-bit) / Quad-core 2.5 GHz / 8 GB RAM / OpenGL 3.3 compatible GPU / 200 MB storage |
 | **Steam Store Page (Wishlist)** | https://store.steampowered.com/app/5797470/?l=english&utm_source=presskit&utm_medium=doc&utm_campaign=beat1_store&utm_content=en *(goes public Dec 15, 2026)* |
 | **Steam Demo Page** | `[TBD: STEAM_DEMO_URL — goes public Jan 27, 2027 alongside the playable demo (App 5805560)]` |
-| **Official Trailer** | `[TBD: TRAILER_YOUTUBE_URL — live Dec 15, 2026]` |
+| **Official Trailer** | https://youtu.be/8jls6lXjjqU |
 | **Media Assets Download** | https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing |
-| **Press & Business Contact** | `press@jojibrothers.com` |
+| **Press & Business Contact** | contact@jojibrothers.com |
 | **Social & Community** | YouTube: `[TBD: YOUTUBE_URL]` · X: `[TBD: X_URL (@jojibrothers)]` · Instagram: `[TBD: INSTAGRAM_URL (@jojibrothers)]` · TikTok: `[TBD: TIKTOK_URL (@jojibrothers)]` · Discord: `[TBD: DISCORD_INVITE_URL — opening Dec 18–20, 2026]` |
 
 ---
@@ -52,8 +52,8 @@ A free public demo launches on **January 27, 2027**, featuring the entire first 
 
 ## 4. Key Features
 
-- **Placement Is Everything**  
-  No paylines, no hidden rules: every effect is written right on a card, relic, or part. Knights promote, wolves breed, and hell eggs hatch into giant beasts. Blank cells shuffle in with your cards, so every single card you add has to earn its place.
+- **Adjacency Is Everything — No Paylines**  
+  Synergies never come from matching rows or columns. Each symbol acts on the ones right beside it: knights promote, wolves breed, hell eggs hatch into giant beasts, and sappers blow the powder kegs next to them. How you place symbols on the grid and design your bag is the whole strategy — blank cells shuffle in too, so every card you add has to earn its place.
 - **Six Part Slots to Rebuild Your Machine**  
   Fit parts into six slots, paint job included. A spotlight that triples one cell's damage, a lever that adds a fifth attack, a mirror reel that clones the left two columns onto the right two so both trigger — each part bends the rules of the slot.
 - **Nudge the Reels**  
@@ -77,7 +77,7 @@ All of the game's art, music and sound effects started from generative AI output
 
 **JojiBrothers** is a two-person indie game development team from South Korea focused on tight, high-impact strategy roguelikes where smart builds snowball into explosive chain reactions. The two developers handle design, engineering, pixel art adaptation, and publishing directly. **Breakingdom** is self-published by JojiBrothers on Steam.
 
-- **Press & Business Contact:** `press@jojibrothers.com`
+- **Press & Business Contact:** contact@jojibrothers.com
 - **Official Socials:** `@jojibrothers` (YouTube / X / Instagram / TikTok)
 - **Studio Discord:** `[TBD: DISCORD_INVITE_URL]`
 
@@ -86,11 +86,10 @@ All of the game's art, music and sound effects started from generative AI output
 ## 7. Media Assets & Press / Creator Permission
 
 ### Included Media Assets (https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing)
-- **Clean Textless Key Art** (3840×1240 PNG) and **4 Store Capsules across 3 Regional Editions** (Main 1232×706, Header 920×430, Vertical 748×896, Cover 600×900 — Global English `BreaKingdom`, Simplified Chinese `摇人攻城`, and Japanese `ブレイキングダム`)
-- **Transparent Official Logos across 3 Regional Editions** (full-resolution master transparent PNGs + 1280×720 transparent PNGs in EN, ZH-Hans, and JA) and Icons (184×184 JPG, 256×256 ICO)
-- **Commander Betty Character Cutouts & Thumbnail Stickers (4 Poses × 2 Variants = 8 PNGs)** — both **clean transparent background cutouts (`RGBA`)** and **ready-to-drop white-bordered YouTube sticker PNGs (`RGBA`)** for video thumbnails and article banners
-- **7 Gameplay Screenshots** (1920×1080 PNG)  
-  *Note: Screenshot `05_conquest` (kingdom map) displays full-game kingdom names. For **demo-only coverage**, please use the 6 screenshots excluding `05` (`01`, `02`, `03`, `04`, `06`, `07`).*
+- **Clean Textless Key Art** (3840×1240 PNG) and **4 Store Capsules** (Main 1232×706, Header 920×430, Vertical 748×896, Cover 600×900)
+- **Transparent Official Logo** (1280×720 PNG) and Icons (184×184 JPG, 256×256 ICO)
+- **9 Gameplay Screenshots** (1920×1080 PNG, current English UI)  
+  *Note: Screenshot `09_map_choose_kingdom` (kingdom map) displays full-game kingdom names beyond the demo's first kingdom. For **demo-only coverage**, please use the 8 screenshots excluding `09`.*
 - **Official Gameplay Trailer & 5-Second GIFs** *(added to the same folder as they finalize)*
 
 ### Permission for Press, Streamers & Content Creators
