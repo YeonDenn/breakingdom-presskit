@@ -1,0 +1,90 @@
+﻿摇人攻城 Breakingdom — 媒体资料包（简体中文）
+============================================================
+
+攻城 Roguelike 卡组构筑游戏：老虎机上的协同效果，决定了你大军的规模
+更新日期：2026-12-17 · 开发/发行：JojiBrothers
+
+1. 基础信息（Factsheet）
+------------------------------------------------------------
+
+游戏名称: 摇人攻城 Breakingdom
+开发商 / 发行商: JojiBrothers（韩国2人独立游戏团队，自主发行）
+游戏类型: 攻城 Roguelike 卡组构筑（Steam 类型：独立、策略）
+平台: Windows · macOS · Steam Deck（Steam）
+游玩人数: 单人
+免费试玩版: 2027年1月27日上线 · 完整的第一个王国（24座城堡）与指挥官贝蒂
+正式版: 2027年3月（直接正式发售，不做抢先体验）
+支持语言: 简体中文、英语、韩语、日语、俄语
+售价: 稍后公布
+最低配置（Windows）: 64位 Windows · 4 GB 内存 · 200 MB 可用空间
+推荐配置（Windows）: 64位 Windows · 8 GB 内存 · 200 MB 可用空间
+Steam 商店页（添加愿望单）: https://store.steampowered.com/app/5797470/?l=schinese&utm_source=presskit&utm_medium=doc&utm_campaign=beat1_store&utm_content=zh_hans
+Steam 开发商主页（关注）: https://store.steampowered.com/developer/jojibrothers
+Steam App ID: 正式版 5797470 · 试玩版 5805560（试玩版页面在上线当天公开）
+官方预告片（哔哩哔哩）: https://www.bilibili.com/video/BV1CFUAzDEqS/
+官方预告片（YouTube）: https://youtu.be/8jls6lXjjqU
+媒体素材下载（中国大陆直连）: https://yeondenn.github.io/breakingdom-presskit/
+媒体素材下载（海外网盘）: https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing
+媒体与商务联系: contact@jojibrothers.com
+哔哩哔哩: https://space.bilibili.com/3747584917114382
+YouTube: https://www.youtube.com/@JojiBrothersDev
+X: https://x.com/JojiBrothersDev
+Instagram: https://www.instagram.com/jojibrothers
+Threads: https://www.threads.com/@jojibrothers
+TikTok: https://www.tiktok.com/@jojibrothers
+Bluesky: https://bsky.app/profile/jojibrothers.bsky.social
+
+2. 一句话简介（Short Description）
+------------------------------------------------------------
+
+拉一下拉杆，百万大军倾巢而出的老虎机肉鸽！5×4盘面上的卡牌彼此联动、越叠越强，威力有多大，就有多少士兵向城堡进军。与老虎机恶魔贝蒂一起，推平人类的城堡吧！
+
+3. 游戏介绍（Overview）
+------------------------------------------------------------
+
+《摇人攻城 Breakingdom》是一款攻城 Roguelike 卡组构筑游戏：老虎机上的协同效果，决定了你大军的规模。
+
+拉下拉杆，5×4老虎机上转出的卡牌彼此联动、越叠越强；威力越大，召唤到战场的士兵就越多，推平人类的城堡。
+
+人类联盟的突袭掀起了人魔战争。战争结束后，魔族被逐出地面，历史遭到篡改，虚假的英雄受到世人歌颂。如今，恶魔贝蒂改造的老虎机正在地底转动，将战死四散的魔族灵魂召唤为佣兵。协助贝蒂讨伐虚假的英雄，揭开人类联盟所掩埋的真相吧。
+
+免费试玩版将于2027年1月27日上线，可以和指挥官贝蒂一起游玩完整的第一个王国（24座城堡）。正式版将于2027年3月直接正式发售，不做抢先体验，届时会有三位指挥官和更多王国。试玩版和正式版均支持 Windows、macOS 和 Steam Deck。
+
+4. 核心特色（Key Features）
+------------------------------------------------------------
+
+- 集结魔族大军
+  每次攻击结束后，会出现三张新卡。挑一张喜欢的放进卡袋，也可以直接跳过。用不上的卡，到商店移除就好。是用法师叠倍率、把弓手集中到同一列，还是把狼群越养越大，全看你怎么构筑卡袋。卡袋里还会混着空格，所以每加进一张卡，都得对得起它占的位置。游戏共有骑士团、弓箭手、魔法、狼群等17个流派，以及100+种强化流派的遗物。
+- 推动转轴
+  转完之后，可以把任意一行或一列推动一格。被挤出去的卡牌会回到卡袋，下一张卡随之补上。差一点就成的组合，推一下就能凑齐。
+- 改造老虎机
+  80+种零件可以改写老虎机的规则，装在拉杆、顶冠、底座等5个改造部位上。涂装可同时改变机器的颜色与性能。
+- 选择指挥官
+  贝蒂抛硬币抬高倍率，金龙把攒下的金币化为火力，杜拉罕挥动暗影之刃劈开防御设施。善用每位指挥官专属的牌桌与三项技能，制定你的策略。
+- 讨伐虚假的英雄
+  与指挥官一同率领魔族大军，把通往王城的24座城堡逐一攻破。击败虚假的英雄，让人类联盟掩埋的真相大白于天下！
+
+5. 关于开发团队（About JojiBrothers）
+------------------------------------------------------------
+
+JojiBrothers 是来自韩国的2人独立游戏团队。策划、程序、美术和发行都由我们两人亲手完成，《摇人攻城 Breakingdom》由 JojiBrothers 在 Steam 自主发行。
+
+- 联系邮箱： contact@jojibrothers.com
+- Steam 开发商主页： https://store.steampowered.com/developer/jojibrothers
+
+6. 媒体素材与使用许可
+------------------------------------------------------------
+
+[素材内容（中国大陆直连：https://yeondenn.github.io/breakingdom-presskit/ ）]
+- 01_PressKit_Text — 媒体资料全文（.txt）与单页基础信息表（PDF）
+- 02_KeyArt_and_Capsules — 无文字主视觉图（3840×1240 PNG）与当前 Steam 商店宣传图4种（主图 1232×706、横幅 920×430、竖图 748×896、库封面 600×900）
+- 03_Logos_and_Icons — 透明背景 Logo（1280×720 PNG）、应用图标（184×184 JPG）、快捷方式图标（256×256 ICO）
+- 04_Screenshots_1080p — 9张实机截图（1920×1080 PNG）
+  只报道试玩版时，请使用除 09（王国地图）以外的8张。09 中能看到试玩版之后的王国名称。
+- 05_Videos_and_GIFs — 5个实机动图（GIF）。官方预告片请看哔哩哔哩 https://www.bilibili.com/video/BV1CFUAzDEqS/
+- 06_Character_Art — 贝蒂插画 4种姿势 × 2种版本（透明背景抠图4张、白边贴纸4张）。这些是用于封面和横幅的插画，游戏本身是像素画风。
+
+中国大陆直连版的截图和动图为简体中文界面，并附带简体中文、英文、日文版 Logo 与商店宣传图；海外网盘版为英文界面。
+
+[媒体与创作者使用许可]
+游戏媒体、作者、博主、视频与直播创作者（个人、MCN、企业均可）都可以在新闻、评测、前瞻、视频、直播、短视频和封面中，自由使用本资料包的全部素材，以及自己录制的游戏画面和声音。可以通过平台广告分成、充电、打赏等方式正常变现，无需事先申请。标注版权信息（© 2026 JojiBrothers）即可，感谢支持。

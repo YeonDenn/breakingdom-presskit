@@ -1,0 +1,86 @@
+﻿Breakingdom — Press Kit (English)
+============================================================
+
+A siege roguelike deckbuilder where your slot synergies become the size of your army.
+Last updated: 2026-12-17 · Developer / Publisher: JojiBrothers
+
+1. Factsheet
+------------------------------------------------------------
+
+Title: Breakingdom
+Developer / Publisher: JojiBrothers (2-person indie team, South Korea; self-published)
+Genre: Siege roguelike deckbuilder (Steam genres: Indie, Strategy)
+Platform: Windows · macOS · Steam Deck (Steam)
+Players: Single-player
+Free Demo: January 27, 2027 · The entire first kingdom (24 castles) with commander Betty
+Full Release: March 2027 (full release, no Early Access)
+Languages: English, Korean, Japanese, Simplified Chinese, Russian
+Price: To be announced
+Minimum Specs (Windows): 64-bit Windows · 4 GB RAM · 200 MB storage
+Recommended Specs (Windows): 64-bit Windows · 8 GB RAM · 200 MB storage
+Steam Page (Wishlist): https://store.steampowered.com/app/5797470/?l=english&utm_source=presskit&utm_medium=doc&utm_campaign=beat1_store&utm_content=en
+Steam Developer Page (Follow): https://store.steampowered.com/developer/jojibrothers
+Steam App IDs: Full game 5797470 · Demo 5805560 (demo page goes live on demo day)
+Official Trailer: https://youtu.be/8jls6lXjjqU
+Media Assets Download: https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing
+Press & Business Contact: contact@jojibrothers.com
+YouTube: https://www.youtube.com/@JojiBrothersDev
+X: https://x.com/JojiBrothersDev
+Bilibili: https://space.bilibili.com/3747584917114382
+Instagram: https://www.instagram.com/jojibrothers
+Threads: https://www.threads.com/@jojibrothers
+TikTok: https://www.tiktok.com/@jojibrothers
+Bluesky: https://bsky.app/profile/jojibrothers.bsky.social
+
+2. Short Description
+------------------------------------------------------------
+
+A slot machine roguelike where one pull of the lever unleashes an army of a million! Cards on a 5×4 slot lock together and power each other up, and the stronger they get, the more soldiers march on the castle. Join Betty, the slot machine demon, and tear down human castles!
+
+3. Overview
+------------------------------------------------------------
+
+Breakingdom is a siege roguelike deckbuilder where your slot synergies become the size of your army.
+
+Pull the lever and the cards that land on the 5×4 slot lock together and grow stronger. The more power they build, the more soldiers are summoned to the battlefield to tear down human castles. Your synergy is your army.
+
+The War of Humans and Demons began with a surprise attack by the Human Alliance. It ended with the demons driven from the surface, history rewritten, and false heroes hailed in their place. Now, deep underground, a slot machine rebuilt by the demon Betty is spinning, summoning the scattered souls of demons who fell in the war as mercenaries. Help Betty bring the false heroes down and uncover the truth the Human Alliance has buried.
+
+The free demo arrives on January 27, 2027, with the entire first kingdom (24 castles) and commander Betty. The full game launches in March 2027 with no Early Access, bringing three commanders and more kingdoms. Both the demo and the full game run on Windows, macOS and Steam Deck.
+
+4. Key Features
+------------------------------------------------------------
+
+- Gather Your Demon Army
+  After every attack, three new cards appear. Add the one you like to your bag, or skip them all. Remove cards you've outgrown at the shop. Stack multipliers with Mages, pack Archers into a single column, or grow a wolf pack: it all depends on how you build your bag. Your bag deals out empty tiles too, so every card you add has to earn its place. 17 families, including Knights, Archers, Arcana and Wolf Pack, and 100+ relics that power them up.
+- Nudge the Reels
+  After the spin, you can nudge any row or column one tile. The card pushed off the edge goes back to your bag, and the next one slides in. Turn a near miss into a complete combo with a single nudge.
+- Rebuild Your Machine
+  80+ parts rewrite how your slot machine works, across 5 part slots including the Lever, Crown and Base. Paint jobs change both your machine's color and its stats.
+- Pick Your Commander
+  Betty flips coins to boost the multiplier, Chrysa turns saved-up gold into firepower, and Dullahan carves through defenses with a shadow blade. Each commander has their own table and three skills to build your strategy around.
+- Bring Down the False Heroes
+  Lead your demon army alongside your commander and topple 24 castles, one by one, all the way to the king's castle. Defeat the false heroes and expose the truth the Human Alliance tried to bury.
+
+5. About JojiBrothers
+------------------------------------------------------------
+
+JojiBrothers is a two-person indie game team from South Korea. The two of us handle design, programming, art and publishing ourselves, and Breakingdom is self-published by JojiBrothers on Steam.
+
+- Contact: contact@jojibrothers.com
+- Steam Developer Page: https://store.steampowered.com/developer/jojibrothers
+
+6. Media Assets & Usage Permission
+------------------------------------------------------------
+
+[What's in the folder (https://drive.google.com/drive/folders/1pE3WUWR2TMVESdawt2PgQzXw-PlW-kol?usp=sharing)]
+- 01_PressKit_Text — The full press kit text (.txt) and a one-page fact sheet (PDF)
+- 02_KeyArt_and_Capsules — Textless key art (3840×1240 PNG) and the 4 current Steam store capsules (Main 1232×706, Header 920×430, Vertical 748×896, Library 600×900)
+- 03_Logos_and_Icons — Transparent logo (1280×720 PNG), app icon (184×184 JPG), shortcut icon (256×256 ICO)
+- 04_Screenshots_1080p — 9 gameplay screenshots (1920×1080 PNG, English UI)
+  For demo-only coverage, please use the 8 screenshots without 09 (kingdom map). Screenshot 09 shows kingdom names beyond the demo.
+- 05_Videos_and_GIFs — 5 gameplay GIFs (English UI). The official trailer is on YouTube: https://youtu.be/8jls6lXjjqU
+- 06_Character_Art — Betty illustrations, 4 poses × 2 versions (4 transparent cutouts, 4 white-outlined stickers). These are illustrations for thumbnails and banners; the game itself is pixel art.
+
+[Permission for press and creators]
+Press, websites, bloggers, YouTubers and streamers (individuals, companies and agency creators alike) may freely use every asset in this press kit, along with gameplay footage and audio they capture themselves, in articles, reviews, previews, videos, livestreams, shorts and thumbnails. Monetization through ads, sponsorships and viewer support is allowed, and no prior permission is needed. A credit line (© 2026 JojiBrothers) is appreciated.
